@@ -68,7 +68,7 @@ spec:
       labels:
         app: hello
     spec:
-      serviceAccount: hello-account
+      serviceAccountName: hello-account
       containers:
         - name: hello
           image: registry.k8s.io/sig-storage/hello-populator:v1.0.1
